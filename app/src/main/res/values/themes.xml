@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.MikroPrint" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/slate</item>
+        <item name="android:statusBarColor">@color/slate</item>
+        <item name="android:navigationBarColor">@color/slate</item>
+    </style>
+    <color name="slate">#0F172A</color>
+</resources>
